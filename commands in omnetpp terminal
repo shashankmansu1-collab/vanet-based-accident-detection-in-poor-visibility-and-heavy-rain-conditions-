@@ -1,0 +1,6 @@
+cd workspace/veins
+make MODE=release
+cd examples/veins
+../../../../bin/opp_run.exe -u Cmdenv -n ".;../../src/veins" -l ../../src/veins -c ClearWeather omnetpp.ini
+../../../../bin/opp_run.exe -u Cmdenv -n ".;../../src/veins" -l ../../src/veins -c RainWeather omnetpp.ini
+../../../../bin/opp_run.exe -u Cmdenv -n ".;../../src/veins" -l ../../src/veins -c FogWeather omnetpp.ini

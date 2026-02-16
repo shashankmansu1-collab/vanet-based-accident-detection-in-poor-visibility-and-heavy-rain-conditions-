@@ -1,0 +1,52 @@
+<?xml version="1.0"?>
+
+<routes>
+
+    <vType id="car"
+           accel="2.6"
+           decel="4.5"
+           sigma="0.5"
+           length="5"
+           minGap="2.5"
+           maxSpeed="15"
+           color="1,1,0"/>
+
+    <!-- MAIN ROUTE (ACCIDENT HERE) -->
+    <route id="route_accident"
+           edges="-39539626 -5445204#2 -5445204#1 113939244#2 -126606716"/>
+
+    <!-- SECOND ROUTE (SIDE ROAD 1) -->
+    <route id="route_side1"
+           edges="85355912 85355911#0 85355911#1 30405356"/>
+
+    <!-- THIRD ROUTE (SIDE ROAD 2) -->
+    <route id="route_side2"
+           edges="23339459 30405358#1 85355912"/>
+
+    <!-- FLOW: accident vehicle -->
+    <flow id="flow_accident"
+          type="car"
+          route="route_accident"
+          begin="0"
+          period="8"
+          number="20">
+        <stop edge="-5445204#1" duration="40"/>
+    </flow>
+
+    <!-- FLOW: other traffic -->
+    <flow id="flow_side1"
+          type="car"
+          route="route_side1"
+          begin="0"
+          period="5"
+          number="30"/>
+
+    <flow id="flow_side2"
+          type="car"
+          route="route_side2"
+          begin="0"
+          period="6"
+          number="30"/>
+
+</routes>
+s
